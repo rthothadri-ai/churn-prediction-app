@@ -65,7 +65,7 @@ input_data = pd.DataFrame([{
 }])
 
 # Set classification threshold
-classification_threshold = 0.5
+classification_threshold = 0.45
 
 # Predict button
 if st.button("Predict"):
